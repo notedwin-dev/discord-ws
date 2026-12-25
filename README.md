@@ -50,5 +50,4 @@ case 'VOICE_STATE_UPDATE':
 
 ## discord-ws Developer:
 - **Edwin Ng:**
-    - 💻Portfolio Website: https://notedwin.co
-    - 🎥Dev YouTube Channel: https://link.notedwin.co/tutorials-youtube
+    - 💻Portfolio Website: https://notedwin.dev
